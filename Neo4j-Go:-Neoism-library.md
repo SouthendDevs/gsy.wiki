@@ -4,13 +4,13 @@ $ ./bin/neo4j console
 
 It should tell you the URL to access the neo4j web frontend.
 
-Set your gopath (the directory must exist):
+Set your gopath, it can be any directory that exists:
 
 $ export GOPATH=$HOME/sdevs/gopath
 
-This will set the gopath in the current terminal and any terminals opened in future. Currently open terminals will not be affected. To preserve the gopath variable between reboots, edit /etc/environment (as root - for example sudo gedit /etc/environment) and add the following line at the end
+This will set the gopath in the current terminal and any terminals opened in future. Currently open terminals will not be affected. To preserve the gopath variable between reboots, edit /etc/environment (as root - for example sudo gedit /etc/environment) and add the following line at the end (again, use your preferred directory)
 
-GOPATH="/home/putusernamehere/sdevs/gopath"
+GOPATH="/home/put-user-name-here/sdevs/gopath"
 
 If you need to check what the gopath is, you can echo it:
 
