@@ -1,11 +1,15 @@
 If you want to run neo4j on localhost, download the community edition, extract it to a directory and run 
+
 $ ./bin/neo4j console
+
 It should tell you the URL to access the neo4j web frontend.
 
 Set your gopath (the directory must exist):
+
 $ export GOPATH=$HOME/sdevs/gopath
 
 If you need to check what the gopath is, you can echo it:
+
 $ echo $GOPATH
 
 Install neoism: (it will install into the gopath)
