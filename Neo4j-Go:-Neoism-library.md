@@ -8,6 +8,10 @@ Set your gopath (the directory must exist):
 
 $ export GOPATH=$HOME/sdevs/gopath
 
+This will set the gopath in the current terminal and any terminals opened in future. Currently open terminals will not be affected. To preserve the gopath variable between reboots, edit /etc/environment (as root - for example sudo gedit /etc/environment) and add the following line at the end
+
+GOPATH="/home/putusernamehere/sdevs/gopath"
+
 If you need to check what the gopath is, you can echo it:
 
 $ echo $GOPATH
