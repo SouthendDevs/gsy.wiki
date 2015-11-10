@@ -18,6 +18,14 @@ Get a table of all congestion values showing which junction IDs they go between:
 
 `MATCH( j1-[rel:ROAD]->j2 ) RETURN j1.id, j2.id, rel.congestion`
 
-Set the congestion value on all roads:
+Set the congestion value on all roads: (this can also add new properties)
 
 `MATCH (j -[rel:ROAD]-> j2) SET rel.congestion = "0.4" RETURN j,rel,j`
+
+
+
+
+
+Remove a property:
+
+`MATCH (j -[rel:ROAD]-> j2) REMOVE rel.conjestion RETURN j,rel,j2`
