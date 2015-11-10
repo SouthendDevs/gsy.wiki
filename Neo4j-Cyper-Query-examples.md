@@ -17,3 +17,7 @@ Get a table of all "conjestion" values:
 Get a table of all "conjestion" values showing which junction IDs they go between:
 
 `MATCH( j1-[rel:ROAD]->j2 ) RETURN j1.id, j2.id, rel.conjestion`
+
+Set the congestion value on all roads:
+
+`MATCH (j -[rel:ROAD]-> j2) SET rel.congestion = "0.4" RETURN j,rel,j`
