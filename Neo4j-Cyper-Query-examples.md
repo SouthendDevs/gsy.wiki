@@ -10,13 +10,13 @@ Get all junctions connected to junctions connected to junction 1:
 
 `MATCH( (j1:Junction {id:"1"}) -[:ROAD]-> j -[:ROAD]-> jj ) RETURN j1,j,jj`
 
-Get a table of all "conjestion" values:
+Get a table of all congestion values:
 
-`MATCH( n-[rel:ROAD]->m ) RETURN rel.conjestion`
+`MATCH( n-[rel:ROAD]->m ) RETURN rel.congestion`
 
-Get a table of all "conjestion" values showing which junction IDs they go between:
+Get a table of all congestion values showing which junction IDs they go between:
 
-`MATCH( j1-[rel:ROAD]->j2 ) RETURN j1.id, j2.id, rel.conjestion`
+`MATCH( j1-[rel:ROAD]->j2 ) RETURN j1.id, j2.id, rel.congestion`
 
 Set the congestion value on all roads:
 
