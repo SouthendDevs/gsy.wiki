@@ -4,23 +4,27 @@ Get everything:
 
 Get all junctions connected to junction 1:
 
-`MATCH( (j1:Junction {id:"1"}) -[:ROAD]-> j ) RETURN j1,j`
+`MATCH( (j:Junction {id:"1"}) -[:ROAD]-> jj ) RETURN j,jj`
 
 Get all junctions connected to junctions connected to junction 1:
 
-`MATCH( (j1:Junction {id:"1"}) -[:ROAD]-> j -[:ROAD]-> jj ) RETURN j1,j,jj`
+`MATCH( (j:Junction {id:"1"}) -[:ROAD]-> jj -[:ROAD]-> jjj ) RETURN j,jj,jjj`
+
+Get only the junctions connected to junctions connected to junction 1, not junction 1 itself or the intermediate junctions
+
+`MATCH( (j:Junction {id:"1"}) -[:ROAD]-> jj -[:ROAD]-> jjj ) RETURN jjj`
 
 Get a table of all congestion values:
 
-`MATCH( n-[rel:ROAD]->m ) RETURN rel.congestion`
+`MATCH( j-[rel:ROAD]->jj ) RETURN rel.congestion`
 
 Get a table of all congestion values showing which junction IDs they go between:
 
-`MATCH( j1-[rel:ROAD]->j2 ) RETURN j1.id, j2.id, rel.congestion`
+`MATCH( j-[rel:ROAD]->jj ) RETURN j.id, jj.id, rel.congestion`
 
 Set the congestion value on all roads: (this can also add new properties)
 
-`MATCH (j -[rel:ROAD]-> j2) SET rel.congestion = "0.4" RETURN j,rel,j`
+`MATCH (j -[rel:ROAD]-> jj) SET rel.congestion = "0.4" RETURN j,rel,jj`
 
 
 
