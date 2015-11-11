@@ -1,3 +1,5 @@
+These queries are made to run on the current 3x3 road grid database, details in the Slack here: https://leighwebpros.slack.com/files/mikeaag/F0CCLA2R1/neo4j_db_details.txt. You need to change the end of the URL from /db/data to /browser.
+
 Get everything:
 
 `MATCH(n) RETURN n`
@@ -32,4 +34,4 @@ Set the congestion value on all roads: (this can also add new properties)
 
 Remove a property:
 
-`MATCH (j -[rel:ROAD]-> j2) REMOVE rel.conjestion RETURN j,rel,j2`
+`MATCH (j -[rel:ROAD]-> jj) REMOVE rel.conjestion RETURN j,rel,jj`
