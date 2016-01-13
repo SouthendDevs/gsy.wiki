@@ -8,9 +8,9 @@ import "time"
 func main(){
 
   client := pusher.Client{
-    AppId: "147794",
-    Key: "93bbc2f887da44fb6b64",
-    Secret: "44596489d116c2a63d9a",
+    AppId: "put id here",
+    Key: "put key here",
+    Secret: "put secret here",
   }
 
   data := map[string]string{
